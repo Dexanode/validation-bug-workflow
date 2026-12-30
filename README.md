@@ -2,6 +2,7 @@
 
 Arsip lengkap workflow, aturan, dan skill milik agen **Validation Bug** (Validator & Triage Independen) di OpenBot, dikemas supaya bisa dipasang di agen lain, termasuk di luar OpenBot (Claude Code, Codex, Cursor, Gemini CLI, atau LLM agent generik).
 
+- **Repo GitHub:** https://github.com/Dexanode/validation-bug-workflow (private, branch `main`)
 - **Tanggal backup:** 2026-12-30
 - **Sumber:** agen `Validation Bug` (`agent-7821d619-2a76-47e4-8d64-20822913b1da`) dan clone `Validation Bug 2` (`agent-2bcc281c-b0d5-4862-96d1-0abd4feeba20`)
 - **Integritas:** jalankan `shasum -a 256 -c MANIFEST.sha256` dari folder root arsip
